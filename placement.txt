@@ -5,4 +5,3 @@ Application Status: Submitted
 Eligibility validation checks student criteria.
 Application Status: Under Review
 Validation fix: reject incomplete application forms.
-Incorrect rule: every student is automatically eligible.
