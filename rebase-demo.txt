@@ -1,1 +1,1 @@
-Release note: Security improvements in the main branch.
+Release note: Student dashboard improvements and security improvements in the main branch.
