@@ -4,3 +4,4 @@ Company: Tech Solutions
 Application Status: Submitted
 Eligibility validation checks student criteria.
 Application Status: Under Review
+Validation fix: reject incomplete application forms.
