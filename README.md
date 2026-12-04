@@ -4,7 +4,9 @@ A system designed to manage student profiles, company job postings,
 placement applications and eligibility verification.
 
 ## Modules
-1. Student Profile Management
+<<<<<<< HEAD
+Student Profile Management and Company and Job Posting Management
+>>>>>>> feature/company-jobs
 2. Company and Job Posting Management
 3. Placement Application and Eligibility Verification
 
