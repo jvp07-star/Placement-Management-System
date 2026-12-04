@@ -1,0 +1,5 @@
+Placement Notification Module
+
+- Application submission notification
+- Eligibility verification notification
+- Placement status update notification
