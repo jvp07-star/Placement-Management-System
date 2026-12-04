@@ -13,3 +13,4 @@ Student Profile Management and Company and Job Posting Management
 ## Technologies
 Git and GitHub
 Team focus: Student Profile Management
+Release 1.1.0: Application validation improvements.
