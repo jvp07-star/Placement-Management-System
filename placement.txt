@@ -1,0 +1,4 @@
+Placement Application
+Student ID: STU001
+Company: Tech Solutions
+Application Status: Submitted
