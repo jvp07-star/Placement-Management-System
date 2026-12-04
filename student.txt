@@ -2,4 +2,4 @@ Student ID: STU001
 Student Name: Joel
 Department: Computer Science
 Year: Final Year
-Eligibility Status: Pending
+Eligibility Status: Eligible
