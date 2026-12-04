@@ -4,3 +4,4 @@ Department: Computer Science
 Year: Final Year
 Eligibility Status: Eligible
 Student profile registration and personal details.
+Student eligibility verification module.
