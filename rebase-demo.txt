@@ -1,1 +1,1 @@
-Release note: Initial Placement Management System version.
+Release note: Security improvements in the main branch.
