@@ -2,3 +2,6 @@ Placement Application
 Student ID: STU001
 Company: Tech Solutions
 Application Status: Submitted
+Eligibility validation checks student criteria.
+Application Status: Under Review
+Validation fix: reject incomplete application forms.
