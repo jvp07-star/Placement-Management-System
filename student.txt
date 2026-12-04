@@ -3,3 +3,4 @@ Student Name: Joel
 Department: Computer Science
 Year: Final Year
 Eligibility Status: Eligible
+Student profile registration and personal details.
